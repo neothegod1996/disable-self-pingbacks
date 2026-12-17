@@ -1,0 +1,2 @@
+msgid ""
+msgstr "Project-Id-Version: Disable Self Pingbacks 0.1.0\nLanguage: en_US\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
